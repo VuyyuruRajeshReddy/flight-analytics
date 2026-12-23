@@ -31,3 +31,6 @@ select = ["E", "F", "I"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-ra"
+
+[project.scripts]
+flight-analytics = "flight_analytics.cli:main"
